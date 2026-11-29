@@ -1,6 +1,6 @@
 {
   "team_name": "Team AI (ILP)",
-  "generated_at_utc": "2026-11-29T03:34:11.290057+00:00",
+  "generated_at_utc": "2026-11-29T15:40:16.029193+00:00",
   "gameweeks": {
     "1": {
       "round": 1,
@@ -6618,8 +6618,8 @@
           "was_subbed_out": false,
           "sub_label": null,
           "points_multiplier": 1,
-          "live_points": 0,
-          "live_minutes": 0,
+          "live_points": 2,
+          "live_minutes": 71,
           "live_settled": false
         },
         {
@@ -6783,9 +6783,9 @@
           "was_subbed_out": false,
           "sub_label": null,
           "points_multiplier": 1,
-          "live_points": 0,
-          "live_minutes": 0,
-          "live_settled": false
+          "live_points": 7,
+          "live_minutes": 88,
+          "live_settled": true
         },
         {
           "name": "Francisco Evanilson de Lima Barbosa",
@@ -6816,8 +6816,8 @@
           "was_subbed_out": false,
           "sub_label": null,
           "points_multiplier": 1,
-          "live_points": 0,
-          "live_minutes": 0,
+          "live_points": 7,
+          "live_minutes": 71,
           "live_settled": false
         },
         {
@@ -6849,8 +6849,8 @@
           "was_subbed_out": false,
           "sub_label": null,
           "points_multiplier": 1,
-          "live_points": 0,
-          "live_minutes": 0,
+          "live_points": 7,
+          "live_minutes": 74,
           "live_settled": false
         },
         {
@@ -6882,8 +6882,8 @@
           "was_subbed_out": false,
           "sub_label": null,
           "points_multiplier": 1,
-          "live_points": 0,
-          "live_minutes": 0,
+          "live_points": 1,
+          "live_minutes": 43,
           "live_settled": false
         },
         {
@@ -6915,8 +6915,8 @@
           "was_subbed_out": false,
           "sub_label": null,
           "points_multiplier": 1,
-          "live_points": 0,
-          "live_minutes": 0,
+          "live_points": 10,
+          "live_minutes": 71,
           "live_settled": false
         },
         {
@@ -6948,8 +6948,8 @@
           "was_subbed_out": false,
           "sub_label": null,
           "points_multiplier": 1,
-          "live_points": 0,
-          "live_minutes": 0,
+          "live_points": 2,
+          "live_minutes": 75,
           "live_settled": false
         },
         {
@@ -7080,8 +7080,8 @@
           "was_subbed_out": false,
           "sub_label": null,
           "points_multiplier": 2,
-          "live_points": 0,
-          "live_minutes": 0,
+          "live_points": 2,
+          "live_minutes": 75,
           "live_settled": false
         }
       ],
@@ -7153,8 +7153,8 @@
           "away": "Liverpool",
           "away_short": "LIV",
           "away_code": 14,
-          "home_score": null,
-          "away_score": null,
+          "home_score": 1,
+          "away_score": 1,
           "kickoff": "2026-11-29 12:00"
         },
         {
@@ -7164,8 +7164,8 @@
           "away": "Newcastle",
           "away_short": "NEW",
           "away_code": 4,
-          "home_score": null,
-          "away_score": null,
+          "home_score": 0,
+          "away_score": 1,
           "kickoff": "2026-11-29 14:05"
         },
         {
@@ -7175,8 +7175,8 @@
           "away": "Hull City",
           "away_short": "HUL",
           "away_code": 88,
-          "home_score": null,
-          "away_score": null,
+          "home_score": 0,
+          "away_score": 2,
           "kickoff": "2026-11-29 14:05"
         },
         {
@@ -7186,8 +7186,8 @@
           "away": "Bournemouth",
           "away_short": "BOU",
           "away_code": 91,
-          "home_score": null,
-          "away_score": null,
+          "home_score": 1,
+          "away_score": 2,
           "kickoff": "2026-11-29 14:05"
         },
         {
@@ -7197,8 +7197,8 @@
           "away": "Spurs",
           "away_short": "TOT",
           "away_code": 6,
-          "home_score": null,
-          "away_score": null,
+          "home_score": 0,
+          "away_score": 2,
           "kickoff": "2026-11-29 14:05"
         },
         {
@@ -7213,12 +7213,12 @@
           "kickoff": "2026-11-29 16:30"
         }
       ],
-      "live_points": 2,
-      "live_points_before_hits": 2,
-      "live_fixtures_played": 4,
+      "live_points": 42,
+      "live_points_before_hits": 42,
+      "live_fixtures_played": 5,
       "live_fixtures_total": 10,
       "live_all_settled": false,
-      "live_updated_utc": "2026-11-29T03:34:11.287835+00:00"
+      "live_updated_utc": "2026-11-29T15:40:16.027300+00:00"
     }
   }
 }
