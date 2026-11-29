@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-28T11:32:39.407939+00:00",
+  "generated_at_utc": "2026-11-29T03:34:11.279727+00:00",
   "gameweeks": {
     "1": {
       "round": 1,
@@ -6421,9 +6421,9 @@
           "was_subbed_out": false,
           "sub_label": null,
           "points_multiplier": 1,
-          "live_points": 0,
-          "live_minutes": 0,
-          "live_settled": false
+          "live_points": 4,
+          "live_minutes": 90,
+          "live_settled": true
         },
         {
           "name": "Diego G\u00f3mez Amarilla",
@@ -6487,9 +6487,9 @@
           "was_subbed_out": false,
           "sub_label": null,
           "points_multiplier": 1,
-          "live_points": 0,
-          "live_minutes": 0,
-          "live_settled": false
+          "live_points": 7,
+          "live_minutes": 76,
+          "live_settled": true
         },
         {
           "name": "Florian Wirtz",
@@ -6586,9 +6586,9 @@
           "was_subbed_out": false,
           "sub_label": null,
           "points_multiplier": 1,
-          "live_points": 0,
-          "live_minutes": 0,
-          "live_settled": false
+          "live_points": 7,
+          "live_minutes": 90,
+          "live_settled": true
         },
         {
           "name": "Jan Paul van Hecke",
@@ -6718,9 +6718,9 @@
           "was_subbed_out": false,
           "sub_label": null,
           "points_multiplier": 1,
-          "live_points": 0,
-          "live_minutes": 0,
-          "live_settled": false
+          "live_points": 2,
+          "live_minutes": 82,
+          "live_settled": true
         },
         {
           "name": "Pascal Gro\u00df",
@@ -6784,9 +6784,9 @@
           "was_subbed_out": false,
           "sub_label": null,
           "points_multiplier": 1,
-          "live_points": 0,
-          "live_minutes": 0,
-          "live_settled": false
+          "live_points": 8,
+          "live_minutes": 90,
+          "live_settled": true
         },
         {
           "name": "Virgil van Dijk",
@@ -6841,8 +6841,8 @@
           "away": "Coventry City",
           "away_short": "COV",
           "away_code": 9,
-          "home_score": null,
-          "away_score": null,
+          "home_score": 3,
+          "away_score": 0,
           "kickoff": "2026-11-28 15:00"
         },
         {
@@ -6852,8 +6852,8 @@
           "away": "Brentford",
           "away_short": "BRE",
           "away_code": 94,
-          "home_score": null,
-          "away_score": null,
+          "home_score": 0,
+          "away_score": 4,
           "kickoff": "2026-11-28 15:00"
         },
         {
@@ -6863,8 +6863,8 @@
           "away": "Aston Villa",
           "away_short": "AVL",
           "away_code": 7,
-          "home_score": null,
-          "away_score": null,
+          "home_score": 2,
+          "away_score": 2,
           "kickoff": "2026-11-28 17:30"
         },
         {
@@ -6934,11 +6934,11 @@
           "kickoff": "2026-11-29 16:30"
         }
       ],
-      "live_points": 0,
-      "live_fixtures_played": 1,
+      "live_points": 28,
+      "live_fixtures_played": 4,
       "live_fixtures_total": 10,
       "live_all_settled": false,
-      "live_updated_utc": "2026-11-28T11:32:39.406777+00:00"
+      "live_updated_utc": "2026-11-29T03:34:11.276303+00:00"
     }
   }
 }
