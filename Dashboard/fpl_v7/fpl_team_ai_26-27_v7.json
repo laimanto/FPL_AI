@@ -1,6 +1,6 @@
 {
   "team_name": "Team AI (ILP)",
-  "generated_at_utc": "2026-11-29T15:40:16.029193+00:00",
+  "generated_at_utc": "2026-11-30T00:41:12.892046+00:00",
   "gameweeks": {
     "1": {
       "round": 1,
@@ -6619,8 +6619,8 @@
           "sub_label": null,
           "points_multiplier": 1,
           "live_points": 2,
-          "live_minutes": 71,
-          "live_settled": false
+          "live_minutes": 90,
+          "live_settled": true
         },
         {
           "name": "David Raya Mart\u00edn",
@@ -6651,9 +6651,9 @@
           "was_subbed_out": false,
           "sub_label": null,
           "points_multiplier": 1,
-          "live_points": 0,
-          "live_minutes": 0,
-          "live_settled": false
+          "live_points": 2,
+          "live_minutes": 90,
+          "live_settled": true
         },
         {
           "name": "Declan Rice",
@@ -6686,7 +6686,7 @@
           "points_multiplier": 1,
           "live_points": 0,
           "live_minutes": 0,
-          "live_settled": false
+          "live_settled": true
         },
         {
           "name": "Erling Haaland",
@@ -6717,9 +6717,9 @@
           "was_subbed_out": false,
           "sub_label": null,
           "points_multiplier": 1,
-          "live_points": 0,
-          "live_minutes": 0,
-          "live_settled": false
+          "live_points": 9,
+          "live_minutes": 90,
+          "live_settled": true
         },
         {
           "name": "Ezri Konsa Ngoyo",
@@ -6750,9 +6750,9 @@
           "was_subbed_out": false,
           "sub_label": null,
           "points_multiplier": 1,
-          "live_points": 0,
-          "live_minutes": 0,
-          "live_settled": false
+          "live_points": 1,
+          "live_minutes": 90,
+          "live_settled": true
         },
         {
           "name": "Florian Wirtz",
@@ -6817,8 +6817,8 @@
           "sub_label": null,
           "points_multiplier": 1,
           "live_points": 7,
-          "live_minutes": 71,
-          "live_settled": false
+          "live_minutes": 84,
+          "live_settled": true
         },
         {
           "name": "Jan Paul van Hecke",
@@ -6850,8 +6850,8 @@
           "sub_label": null,
           "points_multiplier": 1,
           "live_points": 7,
-          "live_minutes": 74,
-          "live_settled": false
+          "live_minutes": 90,
+          "live_settled": true
         },
         {
           "name": "Luka Vu\u0161kovi\u0107",
@@ -6884,7 +6884,7 @@
           "points_multiplier": 1,
           "live_points": 1,
           "live_minutes": 43,
-          "live_settled": false
+          "live_settled": true
         },
         {
           "name": "Marcus Tavernier",
@@ -6916,8 +6916,8 @@
           "sub_label": null,
           "points_multiplier": 1,
           "live_points": 10,
-          "live_minutes": 71,
-          "live_settled": false
+          "live_minutes": 90,
+          "live_settled": true
         },
         {
           "name": "Maxim De Cuyper",
@@ -6949,8 +6949,8 @@
           "sub_label": null,
           "points_multiplier": 1,
           "live_points": 2,
-          "live_minutes": 75,
-          "live_settled": false
+          "live_minutes": 90,
+          "live_settled": true
         },
         {
           "name": "Milan van Ewijk",
@@ -7081,8 +7081,8 @@
           "sub_label": null,
           "points_multiplier": 2,
           "live_points": 2,
-          "live_minutes": 75,
-          "live_settled": false
+          "live_minutes": 90,
+          "live_settled": true
         }
       ],
       "transfers": [
@@ -7175,8 +7175,8 @@
           "away": "Hull City",
           "away_short": "HUL",
           "away_code": 88,
-          "home_score": 0,
-          "away_score": 2,
+          "home_score": 2,
+          "away_score": 3,
           "kickoff": "2026-11-29 14:05"
         },
         {
@@ -7208,17 +7208,17 @@
           "away": "Man City",
           "away_short": "MCI",
           "away_code": 43,
-          "home_score": null,
-          "away_score": null,
+          "home_score": 2,
+          "away_score": 2,
           "kickoff": "2026-11-29 16:30"
         }
       ],
-      "live_points": 42,
-      "live_points_before_hits": 42,
-      "live_fixtures_played": 5,
+      "live_points": 53,
+      "live_points_before_hits": 53,
+      "live_fixtures_played": 10,
       "live_fixtures_total": 10,
-      "live_all_settled": false,
-      "live_updated_utc": "2026-11-29T15:40:16.027300+00:00"
+      "live_all_settled": true,
+      "live_updated_utc": "2026-11-30T00:41:12.889370+00:00"
     }
   }
 }
