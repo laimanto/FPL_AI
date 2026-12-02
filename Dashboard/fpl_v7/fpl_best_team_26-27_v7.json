@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-01T13:15:23.047476+00:00",
+  "generated_at_utc": "2026-12-02T00:35:22.165481+00:00",
   "gameweeks": {
     "1": {
       "round": 1,
@@ -6928,7 +6928,10 @@
           "was_subbed_in": false,
           "was_subbed_out": false,
           "sub_label": null,
-          "points_multiplier": 1
+          "points_multiplier": 1,
+          "live_points": 0,
+          "live_minutes": 0,
+          "live_settled": false
         },
         {
           "name": "Andrew Robertson",
@@ -6958,7 +6961,10 @@
           "was_subbed_in": false,
           "was_subbed_out": false,
           "sub_label": null,
-          "points_multiplier": 1
+          "points_multiplier": 1,
+          "live_points": 0,
+          "live_minutes": 0,
+          "live_settled": false
         },
         {
           "name": "Anton\u00edn Kinsk\u00fd",
@@ -6988,7 +6994,10 @@
           "was_subbed_in": false,
           "was_subbed_out": false,
           "sub_label": null,
-          "points_multiplier": 1
+          "points_multiplier": 1,
+          "live_points": 0,
+          "live_minutes": 0,
+          "live_settled": false
         },
         {
           "name": "Bobby Thomas",
@@ -7018,7 +7027,10 @@
           "was_subbed_in": false,
           "was_subbed_out": false,
           "sub_label": null,
-          "points_multiplier": 1
+          "points_multiplier": 1,
+          "live_points": 8,
+          "live_minutes": 90,
+          "live_settled": true
         },
         {
           "name": "Erling Haaland",
@@ -7048,7 +7060,10 @@
           "was_subbed_in": false,
           "was_subbed_out": false,
           "sub_label": null,
-          "points_multiplier": 2
+          "points_multiplier": 2,
+          "live_points": 0,
+          "live_minutes": 0,
+          "live_settled": false
         },
         {
           "name": "Florian Wirtz",
@@ -7078,7 +7093,10 @@
           "was_subbed_in": false,
           "was_subbed_out": false,
           "sub_label": null,
-          "points_multiplier": 1
+          "points_multiplier": 1,
+          "live_points": 0,
+          "live_minutes": 0,
+          "live_settled": false
         },
         {
           "name": "Francisco Evanilson de Lima Barbosa",
@@ -7108,7 +7126,10 @@
           "was_subbed_in": false,
           "was_subbed_out": false,
           "sub_label": null,
-          "points_multiplier": 1
+          "points_multiplier": 1,
+          "live_points": 0,
+          "live_minutes": 0,
+          "live_settled": false
         },
         {
           "name": "Jan Paul van Hecke",
@@ -7138,7 +7159,10 @@
           "was_subbed_in": false,
           "was_subbed_out": false,
           "sub_label": null,
-          "points_multiplier": 1
+          "points_multiplier": 1,
+          "live_points": 0,
+          "live_minutes": 0,
+          "live_settled": false
         },
         {
           "name": "Leif Davis",
@@ -7168,7 +7192,10 @@
           "was_subbed_in": false,
           "was_subbed_out": false,
           "sub_label": null,
-          "points_multiplier": 1
+          "points_multiplier": 1,
+          "live_points": 1,
+          "live_minutes": 90,
+          "live_settled": true
         },
         {
           "name": "Marcus Tavernier",
@@ -7198,7 +7225,10 @@
           "was_subbed_in": false,
           "was_subbed_out": false,
           "sub_label": null,
-          "points_multiplier": 1
+          "points_multiplier": 1,
+          "live_points": 0,
+          "live_minutes": 0,
+          "live_settled": false
         },
         {
           "name": "Morgan Gibbs-White",
@@ -7228,7 +7258,10 @@
           "was_subbed_in": false,
           "was_subbed_out": false,
           "sub_label": null,
-          "points_multiplier": 1
+          "points_multiplier": 1,
+          "live_points": 0,
+          "live_minutes": 0,
+          "live_settled": false
         },
         {
           "name": "Morgan Rogers",
@@ -7258,7 +7291,10 @@
           "was_subbed_in": false,
           "was_subbed_out": false,
           "sub_label": null,
-          "points_multiplier": 1
+          "points_multiplier": 1,
+          "live_points": 0,
+          "live_minutes": 0,
+          "live_settled": false
         },
         {
           "name": "Regan Slater",
@@ -7288,7 +7324,10 @@
           "was_subbed_in": false,
           "was_subbed_out": false,
           "sub_label": null,
-          "points_multiplier": 1
+          "points_multiplier": 1,
+          "live_points": 0,
+          "live_minutes": 0,
+          "live_settled": false
         },
         {
           "name": "Virgil van Dijk",
@@ -7318,7 +7357,10 @@
           "was_subbed_in": false,
           "was_subbed_out": false,
           "sub_label": null,
-          "points_multiplier": 1
+          "points_multiplier": 1,
+          "live_points": 0,
+          "live_minutes": 0,
+          "live_settled": false
         },
         {
           "name": "\u0110or\u0111e Petrovi\u0107",
@@ -7348,9 +7390,129 @@
           "was_subbed_in": false,
           "was_subbed_out": false,
           "sub_label": null,
-          "points_multiplier": 1
+          "points_multiplier": 1,
+          "live_points": 0,
+          "live_minutes": 0,
+          "live_settled": false
         }
-      ]
+      ],
+      "match_results": [
+        {
+          "home": "Coventry City",
+          "home_short": "COV",
+          "home_code": 9,
+          "away": "Ipswich Town",
+          "away_short": "IPS",
+          "away_code": 40,
+          "home_score": 2,
+          "away_score": 0,
+          "kickoff": "2026-12-01 20:00"
+        },
+        {
+          "home": "Chelsea",
+          "home_short": "CHE",
+          "home_code": 8,
+          "away": "Crystal Palace",
+          "away_short": "CRY",
+          "away_code": 31,
+          "home_score": null,
+          "away_score": null,
+          "kickoff": "2026-12-02 19:30"
+        },
+        {
+          "home": "Hull City",
+          "home_short": "HUL",
+          "home_code": 88,
+          "away": "Nott'm Forest",
+          "away_short": "NFO",
+          "away_code": 17,
+          "home_score": null,
+          "away_score": null,
+          "kickoff": "2026-12-02 19:30"
+        },
+        {
+          "home": "Liverpool",
+          "home_short": "LIV",
+          "home_code": 14,
+          "away": "Sunderland",
+          "away_short": "SUN",
+          "away_code": 56,
+          "home_score": null,
+          "away_score": null,
+          "kickoff": "2026-12-02 19:30"
+        },
+        {
+          "home": "Man City",
+          "home_short": "MCI",
+          "home_code": 43,
+          "away": "Leeds",
+          "away_short": "LEE",
+          "away_code": 2,
+          "home_score": null,
+          "away_score": null,
+          "kickoff": "2026-12-02 19:30"
+        },
+        {
+          "home": "Aston Villa",
+          "home_short": "AVL",
+          "home_code": 7,
+          "away": "Everton",
+          "away_short": "EVE",
+          "away_code": 11,
+          "home_score": null,
+          "away_score": null,
+          "kickoff": "2026-12-02 20:15"
+        },
+        {
+          "home": "Bournemouth",
+          "home_short": "BOU",
+          "home_code": 91,
+          "away": "Brighton",
+          "away_short": "BHA",
+          "away_code": 36,
+          "home_score": null,
+          "away_score": null,
+          "kickoff": "2026-12-02 20:15"
+        },
+        {
+          "home": "Brentford",
+          "home_short": "BRE",
+          "home_code": 94,
+          "away": "Arsenal",
+          "away_short": "ARS",
+          "away_code": 3,
+          "home_score": null,
+          "away_score": null,
+          "kickoff": "2026-12-02 20:15"
+        },
+        {
+          "home": "Newcastle",
+          "home_short": "NEW",
+          "home_code": 4,
+          "away": "Man Utd",
+          "away_short": "MUN",
+          "away_code": 1,
+          "home_score": null,
+          "away_score": null,
+          "kickoff": "2026-12-02 20:15"
+        },
+        {
+          "home": "Spurs",
+          "home_short": "TOT",
+          "home_code": 6,
+          "away": "Fulham",
+          "away_short": "FUL",
+          "away_code": 54,
+          "home_score": null,
+          "away_score": null,
+          "kickoff": "2026-12-03 20:00"
+        }
+      ],
+      "live_points": 0,
+      "live_fixtures_played": 1,
+      "live_fixtures_total": 10,
+      "live_all_settled": false,
+      "live_updated_utc": "2026-12-02T00:35:22.161298+00:00"
     }
   }
 }
