@@ -1,6 +1,6 @@
 {
   "team_name": "Team AI (ILP)",
-  "generated_at_utc": "2026-12-03T00:10:10.184344+00:00",
+  "generated_at_utc": "2026-12-04T00:10:10.867438+00:00",
   "gameweeks": {
     "1": {
       "round": 1,
@@ -7208,9 +7208,9 @@
           "was_subbed_out": false,
           "sub_label": null,
           "points_multiplier": 1,
-          "live_points": 0,
-          "live_minutes": 0,
-          "live_settled": false
+          "live_points": 1,
+          "live_minutes": 90,
+          "live_settled": true
         },
         {
           "name": "David Raya Mart\u00edn",
@@ -7440,8 +7440,8 @@
           "sub_label": null,
           "points_multiplier": 1,
           "live_points": 0,
-          "live_minutes": 0,
-          "live_settled": false
+          "live_minutes": 45,
+          "live_settled": true
         },
         {
           "name": "Luka Vu\u0161kovi\u0107",
@@ -7799,17 +7799,17 @@
           "away": "Fulham",
           "away_short": "FUL",
           "away_code": 54,
-          "home_score": null,
-          "away_score": null,
+          "home_score": 1,
+          "away_score": 1,
           "kickoff": "2026-12-03 20:00"
         }
       ],
-      "live_points": 50,
-      "live_points_before_hits": 50,
-      "live_fixtures_played": 9,
+      "live_points": 58,
+      "live_points_before_hits": 58,
+      "live_fixtures_played": 10,
       "live_fixtures_total": 10,
-      "live_all_settled": false,
-      "live_updated_utc": "2026-12-03T00:10:10.183038+00:00"
+      "live_all_settled": true,
+      "live_updated_utc": "2026-12-04T00:10:10.865769+00:00"
     }
   }
 }

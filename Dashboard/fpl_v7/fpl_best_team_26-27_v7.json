@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-03T00:10:10.176308+00:00",
+  "generated_at_utc": "2026-12-04T00:10:10.859231+00:00",
   "gameweeks": {
     "1": {
       "round": 1,
@@ -6962,9 +6962,9 @@
           "was_subbed_out": false,
           "sub_label": null,
           "points_multiplier": 1,
-          "live_points": 0,
-          "live_minutes": 0,
-          "live_settled": false
+          "live_points": 1,
+          "live_minutes": 17,
+          "live_settled": true
         },
         {
           "name": "Anton\u00edn Kinsk\u00fd",
@@ -6995,9 +6995,9 @@
           "was_subbed_out": false,
           "sub_label": null,
           "points_multiplier": 1,
-          "live_points": 0,
-          "live_minutes": 0,
-          "live_settled": false
+          "live_points": 3,
+          "live_minutes": 90,
+          "live_settled": true
         },
         {
           "name": "Bobby Thomas",
@@ -7161,8 +7161,8 @@
           "sub_label": null,
           "points_multiplier": 1,
           "live_points": 0,
-          "live_minutes": 0,
-          "live_settled": false
+          "live_minutes": 45,
+          "live_settled": true
         },
         {
           "name": "Leif Davis",
@@ -7259,7 +7259,7 @@
           "was_subbed_out": false,
           "sub_label": null,
           "points_multiplier": 1,
-          "live_points": 7,
+          "live_points": 8,
           "live_minutes": 90,
           "live_settled": true
         },
@@ -7503,16 +7503,16 @@
           "away": "Fulham",
           "away_short": "FUL",
           "away_code": 54,
-          "home_score": null,
-          "away_score": null,
+          "home_score": 1,
+          "away_score": 1,
           "kickoff": "2026-12-03 20:00"
         }
       ],
-      "live_points": 42,
-      "live_fixtures_played": 9,
+      "live_points": 47,
+      "live_fixtures_played": 10,
       "live_fixtures_total": 10,
-      "live_all_settled": false,
-      "live_updated_utc": "2026-12-03T00:10:10.171339+00:00"
+      "live_all_settled": true,
+      "live_updated_utc": "2026-12-04T00:10:10.855145+00:00"
     }
   }
 }
