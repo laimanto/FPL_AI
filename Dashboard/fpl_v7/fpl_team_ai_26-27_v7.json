@@ -1,6 +1,6 @@
 {
   "team_name": "Team AI (ILP)",
-  "generated_at_utc": "2026-12-04T12:02:35.454103+00:00",
+  "generated_at_utc": "2026-12-05T05:10:49.832093+00:00",
   "gameweeks": {
     "1": {
       "round": 1,
@@ -7177,7 +7177,7 @@
       "formation": "3-4-3",
       "total_cost": 101.4,
       "forecasted_points": 61,
-      "actual_points": null,
+      "actual_points": 58,
       "players": [
         {
           "name": "Bernd Leno",
@@ -7198,8 +7198,8 @@
           ],
           "cost": 4.5,
           "pred_points": 2.64,
-          "actual_points": null,
-          "actual_minutes": null,
+          "actual_points": 1,
+          "actual_minutes": 90,
           "is_starter": false,
           "is_captain": false,
           "is_vice_captain": false,
@@ -7207,10 +7207,7 @@
           "was_subbed_in": false,
           "was_subbed_out": false,
           "sub_label": null,
-          "points_multiplier": 1,
-          "live_points": 1,
-          "live_minutes": 90,
-          "live_settled": true
+          "points_multiplier": 1
         },
         {
           "name": "David Raya Mart\u00edn",
@@ -7231,8 +7228,8 @@
           ],
           "cost": 6.2,
           "pred_points": 3.69,
-          "actual_points": null,
-          "actual_minutes": null,
+          "actual_points": 2,
+          "actual_minutes": 90,
           "is_starter": true,
           "is_captain": false,
           "is_vice_captain": false,
@@ -7240,10 +7237,7 @@
           "was_subbed_in": false,
           "was_subbed_out": false,
           "sub_label": null,
-          "points_multiplier": 1,
-          "live_points": 2,
-          "live_minutes": 90,
-          "live_settled": true
+          "points_multiplier": 1
         },
         {
           "name": "Dominik Szoboszlai",
@@ -7264,8 +7258,8 @@
           ],
           "cost": 6.8,
           "pred_points": 4.61,
-          "actual_points": null,
-          "actual_minutes": null,
+          "actual_points": 2,
+          "actual_minutes": 90,
           "is_starter": true,
           "is_captain": false,
           "is_vice_captain": false,
@@ -7273,10 +7267,7 @@
           "was_subbed_in": false,
           "was_subbed_out": false,
           "sub_label": null,
-          "points_multiplier": 1,
-          "live_points": 2,
-          "live_minutes": 90,
-          "live_settled": true
+          "points_multiplier": 1
         },
         {
           "name": "Erling Haaland",
@@ -7297,8 +7288,8 @@
           ],
           "cost": 15.7,
           "pred_points": 5.79,
-          "actual_points": null,
-          "actual_minutes": null,
+          "actual_points": 8,
+          "actual_minutes": 90,
           "is_starter": true,
           "is_captain": true,
           "is_vice_captain": false,
@@ -7306,10 +7297,7 @@
           "was_subbed_in": false,
           "was_subbed_out": false,
           "sub_label": null,
-          "points_multiplier": 3,
-          "live_points": 8,
-          "live_minutes": 90,
-          "live_settled": true
+          "points_multiplier": 3
         },
         {
           "name": "Ezri Konsa Ngoyo",
@@ -7330,19 +7318,16 @@
           ],
           "cost": 4.9,
           "pred_points": 3.57,
-          "actual_points": null,
-          "actual_minutes": null,
+          "actual_points": 0,
+          "actual_minutes": 0,
           "is_starter": true,
           "is_captain": false,
           "is_vice_captain": false,
           "sub_priority": null,
           "was_subbed_in": false,
-          "was_subbed_out": false,
-          "sub_label": null,
-          "points_multiplier": 1,
-          "live_points": 0,
-          "live_minutes": 0,
-          "live_settled": true
+          "was_subbed_out": true,
+          "sub_label": "Sub1",
+          "points_multiplier": 1
         },
         {
           "name": "Florian Wirtz",
@@ -7363,8 +7348,8 @@
           ],
           "cost": 7.6,
           "pred_points": 5.05,
-          "actual_points": null,
-          "actual_minutes": null,
+          "actual_points": 10,
+          "actual_minutes": 90,
           "is_starter": true,
           "is_captain": false,
           "is_vice_captain": false,
@@ -7372,10 +7357,7 @@
           "was_subbed_in": false,
           "was_subbed_out": false,
           "sub_label": null,
-          "points_multiplier": 1,
-          "live_points": 10,
-          "live_minutes": 90,
-          "live_settled": true
+          "points_multiplier": 1
         },
         {
           "name": "Francisco Evanilson de Lima Barbosa",
@@ -7396,8 +7378,8 @@
           ],
           "cost": 6.7,
           "pred_points": 4.82,
-          "actual_points": null,
-          "actual_minutes": null,
+          "actual_points": 2,
+          "actual_minutes": 78,
           "is_starter": true,
           "is_captain": false,
           "is_vice_captain": false,
@@ -7405,10 +7387,7 @@
           "was_subbed_in": false,
           "was_subbed_out": false,
           "sub_label": null,
-          "points_multiplier": 1,
-          "live_points": 2,
-          "live_minutes": 78,
-          "live_settled": true
+          "points_multiplier": 1
         },
         {
           "name": "Jan Paul van Hecke",
@@ -7429,8 +7408,8 @@
           ],
           "cost": 5.3,
           "pred_points": 4.52,
-          "actual_points": null,
-          "actual_minutes": null,
+          "actual_points": 0,
+          "actual_minutes": 45,
           "is_starter": true,
           "is_captain": false,
           "is_vice_captain": false,
@@ -7438,10 +7417,7 @@
           "was_subbed_in": false,
           "was_subbed_out": false,
           "sub_label": null,
-          "points_multiplier": 1,
-          "live_points": 0,
-          "live_minutes": 45,
-          "live_settled": true
+          "points_multiplier": 1
         },
         {
           "name": "Luka Vu\u0161kovi\u0107",
@@ -7462,8 +7438,8 @@
           ],
           "cost": 5.4,
           "pred_points": 2.55,
-          "actual_points": null,
-          "actual_minutes": null,
+          "actual_points": 5,
+          "actual_minutes": 90,
           "is_starter": false,
           "is_captain": false,
           "is_vice_captain": false,
@@ -7471,10 +7447,7 @@
           "was_subbed_in": false,
           "was_subbed_out": false,
           "sub_label": null,
-          "points_multiplier": 1,
-          "live_points": 5,
-          "live_minutes": 90,
-          "live_settled": true
+          "points_multiplier": 1
         },
         {
           "name": "Marcus Tavernier",
@@ -7495,8 +7468,8 @@
           ],
           "cost": 6.8,
           "pred_points": 5.18,
-          "actual_points": null,
-          "actual_minutes": null,
+          "actual_points": 1,
+          "actual_minutes": 28,
           "is_starter": true,
           "is_captain": false,
           "is_vice_captain": true,
@@ -7504,10 +7477,7 @@
           "was_subbed_in": false,
           "was_subbed_out": false,
           "sub_label": null,
-          "points_multiplier": 1,
-          "live_points": 1,
-          "live_minutes": 28,
-          "live_settled": true
+          "points_multiplier": 1
         },
         {
           "name": "Maxim De Cuyper",
@@ -7528,8 +7498,8 @@
           ],
           "cost": 5.6,
           "pred_points": 3.35,
-          "actual_points": null,
-          "actual_minutes": null,
+          "actual_points": 5,
+          "actual_minutes": 69,
           "is_starter": true,
           "is_captain": false,
           "is_vice_captain": false,
@@ -7537,10 +7507,7 @@
           "was_subbed_in": false,
           "was_subbed_out": false,
           "sub_label": null,
-          "points_multiplier": 1,
-          "live_points": 5,
-          "live_minutes": 69,
-          "live_settled": true
+          "points_multiplier": 1
         },
         {
           "name": "Milan van Ewijk",
@@ -7561,19 +7528,16 @@
           ],
           "cost": 3.9,
           "pred_points": 3.03,
-          "actual_points": null,
-          "actual_minutes": null,
+          "actual_points": 8,
+          "actual_minutes": 90,
           "is_starter": false,
           "is_captain": false,
           "is_vice_captain": false,
           "sub_priority": 3,
-          "was_subbed_in": false,
+          "was_subbed_in": true,
           "was_subbed_out": false,
-          "sub_label": null,
-          "points_multiplier": 1,
-          "live_points": 8,
-          "live_minutes": 90,
-          "live_settled": true
+          "sub_label": "Sub1",
+          "points_multiplier": 1
         },
         {
           "name": "Morgan Rogers",
@@ -7594,8 +7558,8 @@
           ],
           "cost": 8.3,
           "pred_points": 4.62,
-          "actual_points": null,
-          "actual_minutes": null,
+          "actual_points": 2,
+          "actual_minutes": 90,
           "is_starter": true,
           "is_captain": false,
           "is_vice_captain": false,
@@ -7603,10 +7567,7 @@
           "was_subbed_in": false,
           "was_subbed_out": false,
           "sub_label": null,
-          "points_multiplier": 1,
-          "live_points": 2,
-          "live_minutes": 90,
-          "live_settled": true
+          "points_multiplier": 1
         },
         {
           "name": "Nicolas Jackson",
@@ -7627,8 +7588,8 @@
           ],
           "cost": 7.3,
           "pred_points": 4.34,
-          "actual_points": null,
-          "actual_minutes": null,
+          "actual_points": 2,
+          "actual_minutes": 73,
           "is_starter": true,
           "is_captain": false,
           "is_vice_captain": false,
@@ -7636,10 +7597,7 @@
           "was_subbed_in": false,
           "was_subbed_out": false,
           "sub_label": null,
-          "points_multiplier": 1,
-          "live_points": 2,
-          "live_minutes": 73,
-          "live_settled": true
+          "points_multiplier": 1
         },
         {
           "name": "Pascal Gro\u00df",
@@ -7660,8 +7618,8 @@
           ],
           "cost": 6.4,
           "pred_points": 3.69,
-          "actual_points": null,
-          "actual_minutes": null,
+          "actual_points": 3,
+          "actual_minutes": 90,
           "is_starter": false,
           "is_captain": false,
           "is_vice_captain": false,
@@ -7669,10 +7627,7 @@
           "was_subbed_in": false,
           "was_subbed_out": false,
           "sub_label": null,
-          "points_multiplier": 1,
-          "live_points": 3,
-          "live_minutes": 90,
-          "live_settled": true
+          "points_multiplier": 1
         }
       ],
       "transfers": [
@@ -7685,7 +7640,7 @@
       ],
       "hits": 0,
       "hit_points": 0,
-      "actual_points_before_hits": null,
+      "actual_points_before_hits": 58,
       "bank": 1.8,
       "free_transfers_available": 1,
       "chip_used": "triple_captain",
@@ -7803,13 +7758,7 @@
           "away_score": 1,
           "kickoff": "2026-12-03 20:00"
         }
-      ],
-      "live_points": 58,
-      "live_points_before_hits": 58,
-      "live_fixtures_played": 10,
-      "live_fixtures_total": 10,
-      "live_all_settled": true,
-      "live_updated_utc": "2026-12-04T12:00:22.164018+00:00"
+      ]
     },
     "14": {
       "round": 14,
