@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-06T15:40:13.656784+00:00",
+  "generated_at_utc": "2026-12-07T00:24:55.339689+00:00",
   "gameweeks": {
     "1": {
       "round": 1,
@@ -7768,8 +7768,8 @@
           "sub_label": null,
           "points_multiplier": 1,
           "live_points": 2,
-          "live_minutes": 73,
-          "live_settled": false
+          "live_minutes": 90,
+          "live_settled": true
         },
         {
           "name": "James Hill",
@@ -7867,8 +7867,8 @@
           "sub_label": null,
           "points_multiplier": 1,
           "live_points": 2,
-          "live_minutes": 73,
-          "live_settled": false
+          "live_minutes": 90,
+          "live_settled": true
         },
         {
           "name": "Luke O'Nien",
@@ -7899,9 +7899,9 @@
           "was_subbed_out": false,
           "sub_label": null,
           "points_multiplier": 1,
-          "live_points": 9,
-          "live_minutes": 73,
-          "live_settled": false
+          "live_points": 8,
+          "live_minutes": 90,
+          "live_settled": true
         },
         {
           "name": "Marcus Tavernier",
@@ -8056,7 +8056,7 @@
           "away_short": "FUL",
           "away_code": 54,
           "home_score": 2,
-          "away_score": 1,
+          "away_score": 2,
           "kickoff": "2026-12-06 14:00"
         },
         {
@@ -8077,16 +8077,16 @@
           "away": "Arsenal",
           "away_short": "ARS",
           "away_code": 3,
-          "home_score": null,
-          "away_score": null,
+          "home_score": 1,
+          "away_score": 1,
           "kickoff": "2026-12-06 16:30"
         }
       ],
       "live_points": 58,
-      "live_fixtures_played": 7,
+      "live_fixtures_played": 10,
       "live_fixtures_total": 10,
-      "live_all_settled": false,
-      "live_updated_utc": "2026-12-06T15:40:13.653318+00:00"
+      "live_all_settled": true,
+      "live_updated_utc": "2026-12-07T00:24:55.335768+00:00"
     }
   }
 }
