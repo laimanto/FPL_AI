@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-08T00:37:59.415300+00:00",
+  "generated_at_utc": "2026-12-10T12:26:28.659460+00:00",
   "gameweeks": {
     "1": {
       "round": 1,
@@ -8041,11 +8041,11 @@
     "15": {
       "round": 15,
       "status": "Optimal",
-      "solve_seconds": 0.21,
+      "solve_seconds": 0.3,
       "candidate_pool_size": 15,
       "formation": "4-5-1",
-      "total_cost": 99.9,
-      "forecasted_points": 57,
+      "total_cost": 100.0,
+      "forecasted_points": 58,
       "actual_points": null,
       "players": [
         {
@@ -8066,7 +8066,7 @@
             }
           ],
           "cost": 4.5,
-          "pred_points": 3.6,
+          "pred_points": 3.59,
           "actual_points": null,
           "actual_minutes": null,
           "is_starter": false,
@@ -8096,7 +8096,7 @@
             }
           ],
           "cost": 4.8,
-          "pred_points": 3.87,
+          "pred_points": 3.96,
           "actual_points": null,
           "actual_minutes": null,
           "is_starter": true,
@@ -8126,13 +8126,13 @@
             }
           ],
           "cost": 5.0,
-          "pred_points": 3.11,
+          "pred_points": 3.21,
           "actual_points": null,
           "actual_minutes": null,
           "is_starter": false,
           "is_captain": false,
           "is_vice_captain": false,
-          "sub_priority": 4,
+          "sub_priority": 3,
           "was_subbed_in": false,
           "was_subbed_out": false,
           "sub_label": null,
@@ -8156,7 +8156,7 @@
             }
           ],
           "cost": 6.9,
-          "pred_points": 4.7,
+          "pred_points": 4.69,
           "actual_points": null,
           "actual_minutes": null,
           "is_starter": true,
@@ -8186,7 +8186,7 @@
             }
           ],
           "cost": 15.8,
-          "pred_points": 5.72,
+          "pred_points": 5.81,
           "actual_points": null,
           "actual_minutes": null,
           "is_starter": true,
@@ -8216,7 +8216,7 @@
             }
           ],
           "cost": 8.0,
-          "pred_points": 5.22,
+          "pred_points": 5.19,
           "actual_points": null,
           "actual_minutes": null,
           "is_starter": true,
@@ -8246,7 +8246,7 @@
             }
           ],
           "cost": 8.2,
-          "pred_points": 4.94,
+          "pred_points": 5.14,
           "actual_points": null,
           "actual_minutes": null,
           "is_starter": true,
@@ -8276,7 +8276,7 @@
             }
           ],
           "cost": 6.4,
-          "pred_points": 4.44,
+          "pred_points": 4.48,
           "actual_points": null,
           "actual_minutes": null,
           "is_starter": true,
@@ -8289,30 +8289,60 @@
           "points_multiplier": 1
         },
         {
-          "name": "Jan Paul van Hecke",
-          "web_name": "Van Hecke",
+          "name": "Kristoffer Ajer",
+          "web_name": "Ajer",
           "position": "DEF",
           "position_short": "DF",
-          "team": "Spurs",
-          "team_short": "TOT",
-          "team_code": 6,
-          "photo_code": "469142",
+          "team": "Brentford",
+          "team_short": "BRE",
+          "team_code": 94,
+          "photo_code": "191866",
           "opponents": [
             {
-              "team": "Hull City",
-              "team_short": "HUL",
-              "team_code": 88,
+              "team": "Fulham",
+              "team_short": "FUL",
+              "team_code": 54,
               "was_home": false
             }
           ],
-          "cost": 5.3,
-          "pred_points": 3.91,
+          "cost": 4.6,
+          "pred_points": 3.9,
           "actual_points": null,
           "actual_minutes": null,
           "is_starter": true,
           "is_captain": false,
           "is_vice_captain": false,
           "sub_priority": null,
+          "was_subbed_in": false,
+          "was_subbed_out": false,
+          "sub_label": null,
+          "points_multiplier": 1
+        },
+        {
+          "name": "Luke O'Nien",
+          "web_name": "O'Nien",
+          "position": "DEF",
+          "position_short": "DF",
+          "team": "Sunderland",
+          "team_short": "SUN",
+          "team_code": 56,
+          "photo_code": "167512",
+          "opponents": [
+            {
+              "team": "Nott'm Forest",
+              "team_short": "NFO",
+              "team_code": 17,
+              "was_home": true
+            }
+          ],
+          "cost": 3.9,
+          "pred_points": 3.09,
+          "actual_points": null,
+          "actual_minutes": null,
+          "is_starter": false,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "sub_priority": 4,
           "was_subbed_in": false,
           "was_subbed_out": false,
           "sub_label": null,
@@ -8336,7 +8366,7 @@
             }
           ],
           "cost": 5.7,
-          "pred_points": 4.7,
+          "pred_points": 4.71,
           "actual_points": null,
           "actual_minutes": null,
           "is_starter": true,
@@ -8379,36 +8409,6 @@
           "points_multiplier": 1
         },
         {
-          "name": "Murillo Costa dos Santos",
-          "web_name": "Murillo",
-          "position": "DEF",
-          "position_short": "DF",
-          "team": "Nott'm Forest",
-          "team_short": "NFO",
-          "team_code": 17,
-          "photo_code": "575476",
-          "opponents": [
-            {
-              "team": "Sunderland",
-              "team_short": "SUN",
-              "team_code": 56,
-              "was_home": false
-            }
-          ],
-          "cost": 5.5,
-          "pred_points": 4.04,
-          "actual_points": null,
-          "actual_minutes": null,
-          "is_starter": true,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "sub_priority": null,
-          "was_subbed_in": false,
-          "was_subbed_out": false,
-          "sub_label": null,
-          "points_multiplier": 1
-        },
-        {
           "name": "Pascal Gro\u00df",
           "web_name": "Gro\u00df",
           "position": "MID",
@@ -8426,7 +8426,7 @@
             }
           ],
           "cost": 6.4,
-          "pred_points": 5.1,
+          "pred_points": 5.11,
           "actual_points": null,
           "actual_minutes": null,
           "is_starter": true,
@@ -8456,7 +8456,7 @@
             }
           ],
           "cost": 5.3,
-          "pred_points": 3.58,
+          "pred_points": 3.53,
           "actual_points": null,
           "actual_minutes": null,
           "is_starter": false,
@@ -8469,30 +8469,30 @@
           "points_multiplier": 1
         },
         {
-          "name": "Trai Hume",
-          "web_name": "Hume",
+          "name": "Virgil van Dijk",
+          "web_name": "Virgil",
           "position": "DEF",
           "position_short": "DF",
-          "team": "Sunderland",
-          "team_short": "SUN",
-          "team_code": 56,
-          "photo_code": "487676",
+          "team": "Liverpool",
+          "team_short": "LIV",
+          "team_code": 14,
+          "photo_code": "97032",
           "opponents": [
             {
-              "team": "Nott'm Forest",
-              "team_short": "NFO",
-              "team_code": 17,
+              "team": "Leeds",
+              "team_short": "LEE",
+              "team_code": 2,
               "was_home": true
             }
           ],
-          "cost": 4.1,
-          "pred_points": 3.37,
+          "cost": 6.5,
+          "pred_points": 4.15,
           "actual_points": null,
           "actual_minutes": null,
-          "is_starter": false,
+          "is_starter": true,
           "is_captain": false,
           "is_vice_captain": false,
-          "sub_priority": 3,
+          "sub_priority": null,
           "was_subbed_in": false,
           "was_subbed_out": false,
           "sub_label": null,
