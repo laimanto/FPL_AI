@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-10T12:26:28.659460+00:00",
+  "generated_at_utc": "2026-12-11T12:05:02.936657+00:00",
   "gameweeks": {
     "1": {
       "round": 1,
@@ -8041,7 +8041,7 @@
     "15": {
       "round": 15,
       "status": "Optimal",
-      "solve_seconds": 0.3,
+      "solve_seconds": 0.26,
       "candidate_pool_size": 15,
       "formation": "4-5-1",
       "total_cost": 100.0,
@@ -8066,7 +8066,7 @@
             }
           ],
           "cost": 4.5,
-          "pred_points": 3.59,
+          "pred_points": 3.6,
           "actual_points": null,
           "actual_minutes": null,
           "is_starter": false,
@@ -8096,7 +8096,7 @@
             }
           ],
           "cost": 4.8,
-          "pred_points": 3.96,
+          "pred_points": 4.03,
           "actual_points": null,
           "actual_minutes": null,
           "is_starter": true,
@@ -8156,7 +8156,7 @@
             }
           ],
           "cost": 6.9,
-          "pred_points": 4.69,
+          "pred_points": 4.68,
           "actual_points": null,
           "actual_minutes": null,
           "is_starter": true,
@@ -8186,7 +8186,7 @@
             }
           ],
           "cost": 15.8,
-          "pred_points": 5.81,
+          "pred_points": 5.82,
           "actual_points": null,
           "actual_minutes": null,
           "is_starter": true,
@@ -8221,7 +8221,7 @@
           "actual_minutes": null,
           "is_starter": true,
           "is_captain": false,
-          "is_vice_captain": true,
+          "is_vice_captain": false,
           "sub_priority": null,
           "was_subbed_in": false,
           "was_subbed_out": false,
@@ -8246,12 +8246,12 @@
             }
           ],
           "cost": 8.2,
-          "pred_points": 5.14,
+          "pred_points": 5.21,
           "actual_points": null,
           "actual_minutes": null,
           "is_starter": true,
           "is_captain": false,
-          "is_vice_captain": false,
+          "is_vice_captain": true,
           "sub_priority": null,
           "was_subbed_in": false,
           "was_subbed_out": false,
@@ -8306,7 +8306,7 @@
             }
           ],
           "cost": 4.6,
-          "pred_points": 3.9,
+          "pred_points": 4.01,
           "actual_points": null,
           "actual_minutes": null,
           "is_starter": true,
@@ -8336,7 +8336,7 @@
             }
           ],
           "cost": 3.9,
-          "pred_points": 3.09,
+          "pred_points": 3.1,
           "actual_points": null,
           "actual_minutes": null,
           "is_starter": false,
@@ -8366,7 +8366,7 @@
             }
           ],
           "cost": 5.7,
-          "pred_points": 4.71,
+          "pred_points": 4.82,
           "actual_points": null,
           "actual_minutes": null,
           "is_starter": true,
@@ -8426,7 +8426,7 @@
             }
           ],
           "cost": 6.4,
-          "pred_points": 5.11,
+          "pred_points": 5.1,
           "actual_points": null,
           "actual_minutes": null,
           "is_starter": true,
@@ -8456,7 +8456,7 @@
             }
           ],
           "cost": 5.3,
-          "pred_points": 3.53,
+          "pred_points": 3.55,
           "actual_points": null,
           "actual_minutes": null,
           "is_starter": false,
