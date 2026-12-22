@@ -1,6 +1,6 @@
 {
   "team_name": "Team AI (ILP)",
-  "generated_at_utc": "2026-12-21T00:10:17.368118+00:00",
+  "generated_at_utc": "2026-12-22T00:10:13.568466+00:00",
   "gameweeks": {
     "1": {
       "round": 1,
@@ -9375,9 +9375,9 @@
           "was_subbed_out": false,
           "sub_label": null,
           "points_multiplier": 1,
-          "live_points": 0,
-          "live_minutes": 0,
-          "live_settled": false
+          "live_points": 2,
+          "live_minutes": 90,
+          "live_settled": true
         },
         {
           "name": "Pascal Gro\u00df",
@@ -9569,17 +9569,17 @@
           "away": "Aston Villa",
           "away_short": "AVL",
           "away_code": 7,
-          "home_score": null,
-          "away_score": null,
+          "home_score": 0,
+          "away_score": 2,
           "kickoff": "2026-12-21 20:00"
         }
       ],
-      "live_points": 84,
-      "live_points_before_hits": 84,
-      "live_fixtures_played": 9,
+      "live_points": 86,
+      "live_points_before_hits": 86,
+      "live_fixtures_played": 10,
       "live_fixtures_total": 10,
-      "live_all_settled": false,
-      "live_updated_utc": "2026-12-21T00:10:17.365351+00:00"
+      "live_all_settled": true,
+      "live_updated_utc": "2026-12-22T00:10:13.566833+00:00"
     }
   }
 }
