@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-27T04:07:48.580267+00:00",
+  "generated_at_utc": "2026-12-27T15:40:14.748660+00:00",
   "gameweeks": {
     "1": {
       "round": 1,
@@ -9324,8 +9324,8 @@
           "was_subbed_out": false,
           "sub_label": null,
           "points_multiplier": 1,
-          "live_points": 0,
-          "live_minutes": 0,
+          "live_points": 1,
+          "live_minutes": 82,
           "live_settled": false
         },
         {
@@ -9456,8 +9456,8 @@
           "was_subbed_out": false,
           "sub_label": null,
           "points_multiplier": 1,
-          "live_points": 0,
-          "live_minutes": 0,
+          "live_points": 17,
+          "live_minutes": 65,
           "live_settled": false
         },
         {
@@ -9621,8 +9621,8 @@
           "was_subbed_out": false,
           "sub_label": null,
           "points_multiplier": 1,
-          "live_points": 0,
-          "live_minutes": 0,
+          "live_points": 3,
+          "live_minutes": 82,
           "live_settled": false
         },
         {
@@ -9654,8 +9654,8 @@
           "was_subbed_out": false,
           "sub_label": null,
           "points_multiplier": 1,
-          "live_points": 0,
-          "live_minutes": 0,
+          "live_points": 5,
+          "live_minutes": 82,
           "live_settled": false
         },
         {
@@ -9777,8 +9777,8 @@
           "away": "Chelsea",
           "away_short": "CHE",
           "away_code": 8,
-          "home_score": null,
-          "away_score": null,
+          "home_score": 1,
+          "away_score": 3,
           "kickoff": "2026-12-27 14:00"
         },
         {
@@ -9804,11 +9804,11 @@
           "kickoff": "2026-12-27 19:00"
         }
       ],
-      "live_points": 56,
+      "live_points": 78,
       "live_fixtures_played": 7,
       "live_fixtures_total": 10,
       "live_all_settled": false,
-      "live_updated_utc": "2026-12-27T04:07:48.576781+00:00"
+      "live_updated_utc": "2026-12-27T15:40:14.738693+00:00"
     }
   }
 }
