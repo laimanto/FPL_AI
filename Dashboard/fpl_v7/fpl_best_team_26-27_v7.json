@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-26T15:40:27.141266+00:00",
+  "generated_at_utc": "2026-12-27T04:07:48.580267+00:00",
   "gameweeks": {
     "1": {
       "round": 1,
@@ -9258,9 +9258,9 @@
           "was_subbed_out": false,
           "sub_label": null,
           "points_multiplier": 1,
-          "live_points": 1,
-          "live_minutes": 36,
-          "live_settled": false
+          "live_points": 7,
+          "live_minutes": 90,
+          "live_settled": true
         },
         {
           "name": "Bruno Borges Fernandes",
@@ -9357,9 +9357,9 @@
           "was_subbed_out": false,
           "sub_label": null,
           "points_multiplier": 2,
-          "live_points": 0,
-          "live_minutes": 0,
-          "live_settled": false
+          "live_points": 12,
+          "live_minutes": 90,
+          "live_settled": true
         },
         {
           "name": "Igor Thiago Nascimento Rodrigues",
@@ -9390,9 +9390,9 @@
           "was_subbed_out": false,
           "sub_label": null,
           "points_multiplier": 1,
-          "live_points": 1,
-          "live_minutes": 38,
-          "live_settled": false
+          "live_points": 2,
+          "live_minutes": 90,
+          "live_settled": true
         },
         {
           "name": "Jarrad Branthwaite",
@@ -9423,9 +9423,9 @@
           "was_subbed_out": false,
           "sub_label": null,
           "points_multiplier": 1,
-          "live_points": 2,
-          "live_minutes": 38,
-          "live_settled": false
+          "live_points": 3,
+          "live_minutes": 90,
+          "live_settled": true
         },
         {
           "name": "Jo\u00e3o Pedro Junqueira de Jesus",
@@ -9489,9 +9489,9 @@
           "was_subbed_out": false,
           "sub_label": null,
           "points_multiplier": 1,
-          "live_points": 1,
-          "live_minutes": 38,
-          "live_settled": false
+          "live_points": 3,
+          "live_minutes": 90,
+          "live_settled": true
         },
         {
           "name": "Kristoffer Ajer",
@@ -9522,9 +9522,9 @@
           "was_subbed_out": false,
           "sub_label": null,
           "points_multiplier": 1,
-          "live_points": 1,
-          "live_minutes": 38,
-          "live_settled": false
+          "live_points": 7,
+          "live_minutes": 90,
+          "live_settled": true
         },
         {
           "name": "Luke O'Nien",
@@ -9555,9 +9555,9 @@
           "was_subbed_out": false,
           "sub_label": null,
           "points_multiplier": 1,
-          "live_points": 1,
-          "live_minutes": 38,
-          "live_settled": false
+          "live_points": 10,
+          "live_minutes": 90,
+          "live_settled": true
         },
         {
           "name": "Maxim De Cuyper",
@@ -9588,9 +9588,9 @@
           "was_subbed_out": false,
           "sub_label": null,
           "points_multiplier": 1,
-          "live_points": 1,
-          "live_minutes": 36,
-          "live_settled": false
+          "live_points": 10,
+          "live_minutes": 80,
+          "live_settled": true
         },
         {
           "name": "Milan van Ewijk",
@@ -9687,9 +9687,9 @@
           "was_subbed_out": false,
           "sub_label": null,
           "points_multiplier": 1,
-          "live_points": 2,
-          "live_minutes": 36,
-          "live_settled": false
+          "live_points": 3,
+          "live_minutes": 90,
+          "live_settled": true
         }
       ],
       "match_results": [
@@ -9712,7 +9712,7 @@
           "away_short": "SUN",
           "away_code": 56,
           "home_score": 0,
-          "away_score": 0,
+          "away_score": 2,
           "kickoff": "2026-12-26 15:00"
         },
         {
@@ -9723,7 +9723,7 @@
           "away_short": "BHA",
           "away_code": 36,
           "home_score": 0,
-          "away_score": 1,
+          "away_score": 4,
           "kickoff": "2026-12-26 15:00"
         },
         {
@@ -9755,8 +9755,8 @@
           "away": "Liverpool",
           "away_short": "LIV",
           "away_code": 14,
-          "home_score": null,
-          "away_score": null,
+          "home_score": 1,
+          "away_score": 1,
           "kickoff": "2026-12-26 17:30"
         },
         {
@@ -9766,8 +9766,8 @@
           "away": "Man City",
           "away_short": "MCI",
           "away_code": 43,
-          "home_score": null,
-          "away_score": null,
+          "home_score": 1,
+          "away_score": 2,
           "kickoff": "2026-12-26 20:00"
         },
         {
@@ -9804,11 +9804,11 @@
           "kickoff": "2026-12-27 19:00"
         }
       ],
-      "live_points": 8,
-      "live_fixtures_played": 1,
+      "live_points": 56,
+      "live_fixtures_played": 7,
       "live_fixtures_total": 10,
       "live_all_settled": false,
-      "live_updated_utc": "2026-12-26T15:40:27.138772+00:00"
+      "live_updated_utc": "2026-12-27T04:07:48.576781+00:00"
     }
   }
 }
