@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-27T15:40:14.748660+00:00",
+  "generated_at_utc": "2026-12-28T00:33:31.828265+00:00",
   "gameweeks": {
     "1": {
       "round": 1,
@@ -9291,9 +9291,9 @@
           "was_subbed_out": false,
           "sub_label": null,
           "points_multiplier": 1,
-          "live_points": 0,
-          "live_minutes": 0,
-          "live_settled": false
+          "live_points": 6,
+          "live_minutes": 90,
+          "live_settled": true
         },
         {
           "name": "Carl Rushworth",
@@ -9325,8 +9325,8 @@
           "sub_label": null,
           "points_multiplier": 1,
           "live_points": 1,
-          "live_minutes": 82,
-          "live_settled": false
+          "live_minutes": 90,
+          "live_settled": true
         },
         {
           "name": "Erling Haaland",
@@ -9458,7 +9458,7 @@
           "points_multiplier": 1,
           "live_points": 17,
           "live_minutes": 65,
-          "live_settled": false
+          "live_settled": true
         },
         {
           "name": "Jules Ahoka",
@@ -9622,8 +9622,8 @@
           "sub_label": null,
           "points_multiplier": 1,
           "live_points": 3,
-          "live_minutes": 82,
-          "live_settled": false
+          "live_minutes": 90,
+          "live_settled": true
         },
         {
           "name": "Morgan Rogers",
@@ -9655,8 +9655,8 @@
           "sub_label": null,
           "points_multiplier": 1,
           "live_points": 5,
-          "live_minutes": 82,
-          "live_settled": false
+          "live_minutes": 90,
+          "live_settled": true
         },
         {
           "name": "Pascal Gro\u00df",
@@ -9788,8 +9788,8 @@
           "away": "Nott'm Forest",
           "away_short": "NFO",
           "away_code": 17,
-          "home_score": null,
-          "away_score": null,
+          "home_score": 2,
+          "away_score": 0,
           "kickoff": "2026-12-27 16:30"
         },
         {
@@ -9799,16 +9799,16 @@
           "away": "Arsenal",
           "away_short": "ARS",
           "away_code": 3,
-          "home_score": null,
-          "away_score": null,
+          "home_score": 1,
+          "away_score": 1,
           "kickoff": "2026-12-27 19:00"
         }
       ],
-      "live_points": 78,
-      "live_fixtures_played": 7,
+      "live_points": 94,
+      "live_fixtures_played": 10,
       "live_fixtures_total": 10,
-      "live_all_settled": false,
-      "live_updated_utc": "2026-12-27T15:40:14.738693+00:00"
+      "live_all_settled": true,
+      "live_updated_utc": "2026-12-28T00:33:31.824093+00:00"
     }
   }
 }
