@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-28T13:36:50.604937+00:00",
+  "generated_at_utc": "2026-12-28T14:40:57.702040+00:00",
   "gameweeks": {
     "1": {
       "round": 1,
@@ -9763,7 +9763,7 @@
     "18": {
       "round": 18,
       "status": "Optimal",
-      "solve_seconds": 0.3,
+      "solve_seconds": 0.35,
       "candidate_pool_size": 15,
       "formation": "3-4-3",
       "total_cost": 100.0,
@@ -9788,7 +9788,7 @@
             }
           ],
           "cost": 11.7,
-          "pred_points": 6.0,
+          "pred_points": 5.99,
           "actual_points": null,
           "actual_minutes": null,
           "is_starter": true,
@@ -9818,7 +9818,7 @@
             }
           ],
           "cost": 6.5,
-          "pred_points": 4.63,
+          "pred_points": 4.62,
           "actual_points": null,
           "actual_minutes": null,
           "is_starter": true,
@@ -9848,7 +9848,7 @@
             }
           ],
           "cost": 4.0,
-          "pred_points": 2.2,
+          "pred_points": 2.21,
           "actual_points": null,
           "actual_minutes": null,
           "is_starter": false,
@@ -9968,7 +9968,7 @@
             }
           ],
           "cost": 5.2,
-          "pred_points": 3.92,
+          "pred_points": 3.91,
           "actual_points": null,
           "actual_minutes": null,
           "is_starter": true,
@@ -9998,7 +9998,7 @@
             }
           ],
           "cost": 4.9,
-          "pred_points": 4.32,
+          "pred_points": 4.31,
           "actual_points": null,
           "actual_minutes": null,
           "is_starter": true,
@@ -10028,7 +10028,7 @@
             }
           ],
           "cost": 3.9,
-          "pred_points": 2.71,
+          "pred_points": 2.7,
           "actual_points": null,
           "actual_minutes": null,
           "is_starter": false,
@@ -10058,7 +10058,7 @@
             }
           ],
           "cost": 7.7,
-          "pred_points": 5.1,
+          "pred_points": 5.09,
           "actual_points": null,
           "actual_minutes": null,
           "is_starter": true,
@@ -10088,7 +10088,7 @@
             }
           ],
           "cost": 4.3,
-          "pred_points": 2.07,
+          "pred_points": 2.06,
           "actual_points": null,
           "actual_minutes": null,
           "is_starter": false,
@@ -10148,7 +10148,7 @@
             }
           ],
           "cost": 8.1,
-          "pred_points": 5.31,
+          "pred_points": 5.32,
           "actual_points": null,
           "actual_minutes": null,
           "is_starter": true,

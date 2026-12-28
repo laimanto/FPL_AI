@@ -1,6 +1,6 @@
 {
   "team_name": "Team AI (ILP)",
-  "generated_at_utc": "2026-12-28T13:36:55.304702+00:00",
+  "generated_at_utc": "2026-12-28T14:41:01.999245+00:00",
   "gameweeks": {
     "1": {
       "round": 1,
@@ -10125,9 +10125,9 @@
       "status": "Optimal",
       "solve_seconds": 0.0,
       "candidate_pool_size": 15,
-      "formation": "3-4-3",
-      "total_cost": 103.1,
-      "forecasted_points": 55,
+      "formation": "3-5-2",
+      "total_cost": 101.8,
+      "forecasted_points": 54,
       "actual_points": null,
       "players": [
         {
@@ -10148,43 +10148,13 @@
             }
           ],
           "cost": 4.5,
-          "pred_points": 2.35,
+          "pred_points": 2.36,
           "actual_points": null,
           "actual_minutes": null,
           "is_starter": false,
           "is_captain": false,
           "is_vice_captain": false,
           "sub_priority": 1,
-          "was_subbed_in": false,
-          "was_subbed_out": false,
-          "sub_label": null,
-          "points_multiplier": 1
-        },
-        {
-          "name": "Cody Gakpo",
-          "web_name": "Gakpo",
-          "position": "MID",
-          "position_short": "MF",
-          "team": "Liverpool",
-          "team_short": "LIV",
-          "team_code": 14,
-          "photo_code": "243298",
-          "opponents": [
-            {
-              "team": "Aston Villa",
-              "team_short": "AVL",
-              "team_code": 7,
-              "was_home": false
-            }
-          ],
-          "cost": 7.0,
-          "pred_points": 1.96,
-          "actual_points": null,
-          "actual_minutes": null,
-          "is_starter": false,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "sub_priority": 4,
           "was_subbed_in": false,
           "was_subbed_out": false,
           "sub_label": null,
@@ -10238,7 +10208,7 @@
             }
           ],
           "cost": 6.5,
-          "pred_points": 4.63,
+          "pred_points": 4.62,
           "actual_points": null,
           "actual_minutes": null,
           "is_starter": true,
@@ -10268,7 +10238,7 @@
             }
           ],
           "cost": 6.9,
-          "pred_points": 4.1,
+          "pred_points": 4.09,
           "actual_points": null,
           "actual_minutes": null,
           "is_starter": true,
@@ -10341,6 +10311,36 @@
           "points_multiplier": 1
         },
         {
+          "name": "Francisco Evanilson de Lima Barbosa",
+          "web_name": "Evanilson",
+          "position": "FWD",
+          "position_short": "FW",
+          "team": "Bournemouth",
+          "team_short": "BOU",
+          "team_code": 91,
+          "photo_code": "444102",
+          "opponents": [
+            {
+              "team": "Crystal Palace",
+              "team_short": "CRY",
+              "team_code": 31,
+              "was_home": false
+            }
+          ],
+          "cost": 6.6,
+          "pred_points": 2.56,
+          "actual_points": null,
+          "actual_minutes": null,
+          "is_starter": false,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "sub_priority": 3,
+          "was_subbed_in": false,
+          "was_subbed_out": false,
+          "sub_label": null,
+          "points_multiplier": 1
+        },
+        {
           "name": "Jan Paul van Hecke",
           "web_name": "Van Hecke",
           "position": "DEF",
@@ -10371,36 +10371,6 @@
           "points_multiplier": 1
         },
         {
-          "name": "Jo\u00e3o Pedro Junqueira de Jesus",
-          "web_name": "Jo\u00e3o Pedro",
-          "position": "FWD",
-          "position_short": "FW",
-          "team": "Chelsea",
-          "team_short": "CHE",
-          "team_code": 8,
-          "photo_code": "475168",
-          "opponents": [
-            {
-              "team": "Ipswich Town",
-              "team_short": "IPS",
-              "team_code": 40,
-              "was_home": false
-            }
-          ],
-          "cost": 7.7,
-          "pred_points": 5.1,
-          "actual_points": null,
-          "actual_minutes": null,
-          "is_starter": true,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "sub_priority": null,
-          "was_subbed_in": false,
-          "was_subbed_out": false,
-          "sub_label": null,
-          "points_multiplier": 1
-        },
-        {
           "name": "Luka Vu\u0161kovi\u0107",
           "web_name": "Vuskovic",
           "position": "DEF",
@@ -10418,7 +10388,37 @@
             }
           ],
           "cost": 5.6,
-          "pred_points": 3.67,
+          "pred_points": 3.68,
+          "actual_points": null,
+          "actual_minutes": null,
+          "is_starter": true,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "sub_priority": null,
+          "was_subbed_in": false,
+          "was_subbed_out": false,
+          "sub_label": null,
+          "points_multiplier": 1
+        },
+        {
+          "name": "Martin \u00d8degaard",
+          "web_name": "\u00d8degaard",
+          "position": "MID",
+          "position_short": "MF",
+          "team": "Arsenal",
+          "team_short": "ARS",
+          "team_code": 3,
+          "photo_code": "184029",
+          "opponents": [
+            {
+              "team": "Fulham",
+              "team_short": "FUL",
+              "team_code": 54,
+              "was_home": false
+            }
+          ],
+          "cost": 6.8,
+          "pred_points": 4.34,
           "actual_points": null,
           "actual_minutes": null,
           "is_starter": true,
@@ -10448,7 +10448,7 @@
             }
           ],
           "cost": 5.8,
-          "pred_points": 4.11,
+          "pred_points": 4.12,
           "actual_points": null,
           "actual_minutes": null,
           "is_starter": true,
@@ -10484,7 +10484,7 @@
           "is_starter": false,
           "is_captain": false,
           "is_vice_captain": false,
-          "sub_priority": 3,
+          "sub_priority": 4,
           "was_subbed_in": false,
           "was_subbed_out": false,
           "sub_label": null,
@@ -10508,7 +10508,7 @@
             }
           ],
           "cost": 8.1,
-          "pred_points": 5.31,
+          "pred_points": 5.32,
           "actual_points": null,
           "actual_minutes": null,
           "is_starter": true,
@@ -10568,7 +10568,7 @@
             }
           ],
           "cost": 5.5,
-          "pred_points": 4.43,
+          "pred_points": 4.45,
           "actual_points": null,
           "actual_minutes": null,
           "is_starter": true,
@@ -10583,16 +10583,16 @@
       ],
       "transfers": [
         {
-          "out": "Francisco Evanilson de Lima Barbosa",
-          "in": "Jo\u00e3o Pedro Junqueira de Jesus",
-          "gain_over_window": 9.12,
+          "out": "Cody Gakpo",
+          "in": "Martin \u00d8degaard",
+          "gain_over_window": 12.22,
           "paid": false
         }
       ],
       "hits": 0,
       "hit_points": 0,
       "actual_points_before_hits": null,
-      "bank": 0.4,
+      "bank": 1.9,
       "free_transfers_available": 1,
       "chip_used": null,
       "is_preview": false,
