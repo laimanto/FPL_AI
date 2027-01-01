@@ -1,6 +1,6 @@
 {
   "team_name": "Team AI (ILP)",
-  "generated_at_utc": "2027-01-01T03:02:56.892112+00:00",
+  "generated_at_utc": "2027-01-01T13:47:30.680211+00:00",
   "gameweeks": {
     "1": {
       "round": 1,
@@ -10716,8 +10716,8 @@
       "solve_seconds": 0.0,
       "candidate_pool_size": 15,
       "formation": "3-5-2",
-      "total_cost": 101.2,
-      "forecasted_points": 60,
+      "total_cost": 101.3,
+      "forecasted_points": 61,
       "actual_points": null,
       "players": [
         {
@@ -10738,7 +10738,7 @@
             }
           ],
           "cost": 4.5,
-          "pred_points": 2.55,
+          "pred_points": 2.54,
           "actual_points": null,
           "actual_minutes": null,
           "is_starter": false,
@@ -10768,7 +10768,7 @@
             }
           ],
           "cost": 6.2,
-          "pred_points": 4.16,
+          "pred_points": 4.33,
           "actual_points": null,
           "actual_minutes": null,
           "is_starter": true,
@@ -10798,7 +10798,7 @@
             }
           ],
           "cost": 6.6,
-          "pred_points": 5.14,
+          "pred_points": 5.09,
           "actual_points": null,
           "actual_minutes": null,
           "is_starter": true,
@@ -10828,7 +10828,7 @@
             }
           ],
           "cost": 6.9,
-          "pred_points": 5.09,
+          "pred_points": 5.2,
           "actual_points": null,
           "actual_minutes": null,
           "is_starter": true,
@@ -10858,7 +10858,7 @@
             }
           ],
           "cost": 15.9,
-          "pred_points": 5.8,
+          "pred_points": 5.76,
           "actual_points": null,
           "actual_minutes": null,
           "is_starter": true,
@@ -10887,13 +10887,13 @@
               "was_home": true
             }
           ],
-          "cost": 8.0,
-          "pred_points": 5.35,
+          "cost": 8.1,
+          "pred_points": 5.58,
           "actual_points": null,
           "actual_minutes": null,
           "is_starter": true,
           "is_captain": false,
-          "is_vice_captain": false,
+          "is_vice_captain": true,
           "sub_priority": null,
           "was_subbed_in": false,
           "was_subbed_out": false,
@@ -10918,7 +10918,7 @@
             }
           ],
           "cost": 8.4,
-          "pred_points": 4.89,
+          "pred_points": 4.98,
           "actual_points": null,
           "actual_minutes": null,
           "is_starter": true,
@@ -10947,8 +10947,8 @@
               "was_home": true
             }
           ],
-          "cost": 4.9,
-          "pred_points": 4.46,
+          "cost": 5.0,
+          "pred_points": 4.56,
           "actual_points": null,
           "actual_minutes": null,
           "is_starter": true,
@@ -10991,24 +10991,24 @@
           "points_multiplier": 1
         },
         {
-          "name": "Martin \u00d8degaard",
-          "web_name": "\u00d8degaard",
+          "name": "Morgan Gibbs-White",
+          "web_name": "Gibbs-White",
           "position": "MID",
           "position_short": "MF",
-          "team": "Arsenal",
-          "team_short": "ARS",
-          "team_code": 3,
-          "photo_code": "184029",
+          "team": "Nott'm Forest",
+          "team_short": "NFO",
+          "team_code": 17,
+          "photo_code": "222531",
           "opponents": [
             {
-              "team": "Ipswich Town",
-              "team_short": "IPS",
-              "team_code": 40,
+              "team": "Fulham",
+              "team_short": "FUL",
+              "team_code": 54,
               "was_home": true
             }
           ],
-          "cost": 6.9,
-          "pred_points": 4.86,
+          "cost": 7.9,
+          "pred_points": 5.01,
           "actual_points": null,
           "actual_minutes": null,
           "is_starter": true,
@@ -11037,13 +11037,43 @@
               "was_home": true
             }
           ],
-          "cost": 8.1,
-          "pred_points": 5.48,
+          "cost": 8.2,
+          "pred_points": 5.43,
           "actual_points": null,
           "actual_minutes": null,
           "is_starter": true,
           "is_captain": false,
-          "is_vice_captain": true,
+          "is_vice_captain": false,
+          "sub_priority": null,
+          "was_subbed_in": false,
+          "was_subbed_out": false,
+          "sub_label": null,
+          "points_multiplier": 1
+        },
+        {
+          "name": "Nico Elvedi",
+          "web_name": "Elvedi",
+          "position": "DEF",
+          "position_short": "DF",
+          "team": "Leeds",
+          "team_short": "LEE",
+          "team_code": 2,
+          "photo_code": "173774",
+          "opponents": [
+            {
+              "team": "Everton",
+              "team_short": "EVE",
+              "team_code": 11,
+              "was_home": true
+            }
+          ],
+          "cost": 4.6,
+          "pred_points": 4.39,
+          "actual_points": null,
+          "actual_minutes": null,
+          "is_starter": true,
+          "is_captain": false,
+          "is_vice_captain": false,
           "sub_priority": null,
           "was_subbed_in": false,
           "was_subbed_out": false,
@@ -11068,67 +11098,7 @@
             }
           ],
           "cost": 6.4,
-          "pred_points": 4.93,
-          "actual_points": null,
-          "actual_minutes": null,
-          "is_starter": true,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "sub_priority": null,
-          "was_subbed_in": false,
-          "was_subbed_out": false,
-          "sub_label": null,
-          "points_multiplier": 1
-        },
-        {
-          "name": "Robin Roefs",
-          "web_name": "Roefs",
-          "position": "GKP",
-          "position_short": "GK",
-          "team": "Sunderland",
-          "team_short": "SUN",
-          "team_code": 56,
-          "photo_code": "498016",
-          "opponents": [
-            {
-              "team": "Hull City",
-              "team_short": "HUL",
-              "team_code": 88,
-              "was_home": true
-            }
-          ],
-          "cost": 4.8,
-          "pred_points": 3.42,
-          "actual_points": null,
-          "actual_minutes": null,
-          "is_starter": false,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "sub_priority": 1,
-          "was_subbed_in": false,
-          "was_subbed_out": false,
-          "sub_label": null,
-          "points_multiplier": 1
-        },
-        {
-          "name": "Tarik Muharemovi\u0107",
-          "web_name": "Muharemovi\u0107",
-          "position": "DEF",
-          "position_short": "DF",
-          "team": "Leeds",
-          "team_short": "LEE",
-          "team_code": 2,
-          "photo_code": "522047",
-          "opponents": [
-            {
-              "team": "Everton",
-              "team_short": "EVE",
-              "team_code": 11,
-              "was_home": true
-            }
-          ],
-          "cost": 5.5,
-          "pred_points": 4.52,
+          "pred_points": 4.91,
           "actual_points": null,
           "actual_minutes": null,
           "is_starter": true,
@@ -11158,13 +11128,43 @@
             }
           ],
           "cost": 4.2,
-          "pred_points": 4.14,
+          "pred_points": 4.16,
           "actual_points": null,
           "actual_minutes": null,
           "is_starter": false,
           "is_captain": false,
           "is_vice_captain": false,
           "sub_priority": 2,
+          "was_subbed_in": false,
+          "was_subbed_out": false,
+          "sub_label": null,
+          "points_multiplier": 1
+        },
+        {
+          "name": "\u0110or\u0111e Petrovi\u0107",
+          "web_name": "Petrovi\u0107",
+          "position": "GKP",
+          "position_short": "GK",
+          "team": "Bournemouth",
+          "team_short": "BOU",
+          "team_code": 91,
+          "photo_code": "457569",
+          "opponents": [
+            {
+              "team": "Aston Villa",
+              "team_short": "AVL",
+              "team_code": 7,
+              "was_home": true
+            }
+          ],
+          "cost": 4.5,
+          "pred_points": 3.47,
+          "actual_points": null,
+          "actual_minutes": null,
+          "is_starter": false,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "sub_priority": 1,
           "was_subbed_in": false,
           "was_subbed_out": false,
           "sub_label": null,
